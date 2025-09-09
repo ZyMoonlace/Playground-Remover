@@ -1,0 +1,5 @@
+{
+  "name": "AI Playground Remover",
+  "description": "An AI-powered tool to remove the playground from your images, leaving only the beautiful background scenery.",
+  "requestFramePermissions": []
+}
